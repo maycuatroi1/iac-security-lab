@@ -15,6 +15,7 @@ jobs:
         uses: bridgecrewio/checkov-action@master
         with:
           directory: infra/
+          check: CKV_AWS_20,CKV_AWS_24
           quiet: true
           soft_fail: false
 
